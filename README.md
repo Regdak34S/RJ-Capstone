@@ -156,7 +156,7 @@ All of the above were executed on 2026-11-21 against this tree.
 │   └── ui/styles.css
 ├── seed/project.json
 ├── tests/           # unit | integration | acceptance | data
-└── docs/            # development, runbook, handoff, ADRs, etc …
+└── docs/            # development, demo, presentation, etc …
 ```
 
 ---
