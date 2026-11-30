@@ -1,7 +1,7 @@
 # Content Creation Project (RJ-Capstone)
 
 **Author:** Reggie Johnson  
-**Current Milestone:** 14 - Deployable Release v1.0 & Handoff Package   
+**Current Milestone:** 15 - Presentation Deck, Demo Script & Rehearsal   
 **Status:** **v1.0.0** · suite green (29 tests)  
 **License:** Apache-2.0 (SPDX: `Apache-2.0`) — see [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 
