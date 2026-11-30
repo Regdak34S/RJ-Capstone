@@ -1,65 +1,33 @@
-# Demo Script Template
-
-
-## Header — fill this before you write a single step
+# Demo Script — Content Creation Project
 
 ```
-Demo target:      [ local | staging | production ]  ->  URL: ____________________
-Account used:     demo@example.invalid  /  password from the seed script (never a real one)
-Seed command:     ____________________________________________
-Reset command:    ____________________________________________
-Network needed:   [ yes / no ]   Third-party calls during demo: ______________
-Time budget:      ____ minutes    Fallback recording: docs/presentation/demo-fallback.mp4
+Demo target:      local  ->  http://127.0.0.1:8080/
+Account used:     none (single-user, no auth)
+Seed command:     reload page on empty localStorage OR ensure seed via app boot
+Reset command:    DevTools → Application → Local Storage → clear origin; hard refresh
+Network needed:   no (static files + localStorage)
+Time budget:      7 minutes
+Fallback:         docs/presentation/demo-fallback.mp4 (or fallback-link.txt)
 ```
 
-Rules that are not optional:
-- **Seeded, deterministic data.** No typing a paragraph into a form on stage.
-- **Placeholder credentials only.** `demo@example.invalid` and a seed-script password. Never a real key.
-- **Every step names the requirement it satisfies.** That is the whole point of demoing.
-- **A reset command** that puts the system back so you can run the demo twice.
-- **A recorded fallback** that plays with the wifi off.
+## Failure protocol
 
----
+1. One retry maximum on the failed step.  
+2. Say the defect ID out loud if known (e.g. DEF-005 caret).  
+3. Jump to fallback at the timestamp in the table; narrate; continue.  
+4. Do not debug live past 20 seconds.
 
-## Step table
+## Steps
 
-| # | Do exactly this | Expect exactly this | Sec | Satisfies | If it fails |
-|---|---|---|---:|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
-| 6 | | | | | |
+| # | Action (exact) | Expected result | Sec | Req ID | Failure → fallback @ |
+|---|----------------|-----------------|----:|--------|----------------------|
+| 1 | Open app after reset/seed | Heading **Capstone Content Project**; row **Introduction — draft** | 45 | FR-VIEW-11, FR-LOAD-10 | 0:00 |
+| 2 | Point at Methods row | Second section **Methods — not_started** visible | 30 | FR-VIEW-11, FR-SEC-07 | 0:45 |
+| 3 | Add section named “Results” | New row appears with status not_started | 60 | FR-MAP-01 | 1:15 |
+| 4 | Select Introduction; edit body text; **Save** | Body persists; dirty cleared | 75 | FR-DRAFT-02, FR-SAVE-09 | 2:15 |
+| 5 | Set status to **in_review** | Status text updates on the row | 45 | FR-PROG-03 | 3:30 |
+| 6 | Hard refresh browser | Same sections and body return from localStorage | 60 | FR-LOAD-10, FR-SAVE-09 | 4:15 |
+| 7 | Optional: note FORCE_STORAGE_DOWN smoke offline | (verbal) CI proves STORAGE_UNAVAILABLE path | 30 | NFR-REL | 5:15 |
 
----
+**Close:** “That is the core path: map, draft, status, save, reload — no server.”
 
-## Worked example — PantryPilot (the book's running example; yours will differ)
-
-| # | Do exactly this | Expect exactly this | Sec | Satisfies | If it fails |
-|---|---|---|---:|---|---|
-| 1 | Load the deployed URL, already open in tab 2 | Pantry list with 12 seeded items | 20 | FR-01 | Switch to tab 3 (local instance, same seed) |
-| 2 | Click **Expiring soon** | Three items, yogurt highlighted red (expires tomorrow) | 40 | FR-07, NFR-02 | Say the number, cut to step 4 |
-| 3 | Scan the printed barcode card taped to the laptop | "Cannellini Beans, 15 oz" resolves in under 2 s | 60 | FR-04 | Cached lookup is pre-seeded — click **Add from cache** |
-| 4 | Click **Cook tonight** | Two recipes, each using only pantry items | 60 | FR-09 | Play fallback 2:10–3:05 |
-| 5 | Toggle **AI suggestions** on, click again | Third suggestion appears, labeled "AI-generated — verify" | 50 | FR-12, NFR-08 | Say: "the label is the point"; skip |
-| 6 | Open the item that failed a lookup | Error banner: "Product not found. Add manually." | 30 | FR-05 (error path) | Skip; it is on slide 16 |
-| 7 | Run the reset command in the pinned terminal | Seeded state restored, 12 items | 20 | — | Do not retry on stage |
-
-**Total: 4:40 of a 7:00 budget.** The 2:20 of slack is not waste — it is the only thing standing
-between one slow page load and a talk that runs over.
-
----
-
-## The failure protocol
-
-Decide these now, in writing, while you are calm.
-
-1. **One retry, maximum.** If a step fails twice, you are done improvising.
-2. **Say the sentence out loud:** "That's a defect — DEF-041 in my log. Here's the recording."
-3. **Cut to the fallback** at the timestamp written next to that step. Keep talking over it.
-4. **Never debug on stage.** Never open a terminal to "just check something."
-5. **Never apologize twice.** Name it once, show the evidence, move.
-
-A demo that fails and is recovered in fifteen seconds costs you almost nothing.
-A demo that fails and is debugged for four minutes costs you the rest of the talk.
