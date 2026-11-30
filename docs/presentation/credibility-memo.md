@@ -27,4 +27,3 @@ Assistant drafted README/runbook structure and presentation outlines. I executed
 ## 5. Honest grade (self)
 
 Against Week-16 documentation/implementation themes: strong on reproducibility and honesty; weaker on full Must delivery and browser-level acceptance automation. Gap to “want” score is mostly FR-ASM-05 / FR-CHECK-12 product depth, not missing paperwork.
-ploading credibility-memo.md…]()
