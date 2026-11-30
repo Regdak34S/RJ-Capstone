@@ -1,1 +1,32 @@
+pass,section,planned_min,actual_min,note
+1,hook,1.5,2.0,too much setup biography — cut
+1,problem,3.0,3.5,ok
+1,scope,2.5,3.0,listed too many FRs
+1,architecture,3.0,3.5,lingered on diagram
+1,decisions,3.0,2.5,ok
+1,demo,7.0,8.0,typed instead of seed — fix
+1,evidence,3.5,3.0,ok
+1,not-done,1.5,1.0,rushed
+1,lessons,1.5,1.0,ok
+1,questions,3.5,3.5,buffer
+2,hook,1.5,1.5,tight one-liner
+2,problem,3.0,2.5,one concrete scenario only
+2,scope,2.5,2.5,counts only
+2,architecture,3.0,3.0,ok
+2,decisions,3.0,2.5,one ADR shortened
+2,demo,7.0,6.5,seeded path only
+2,evidence,3.5,3.5,ok
+2,not-done,1.5,1.5,ok
+2,lessons,1.5,1.0,CUT ready
+2,questions,3.5,4.0,extra buffer
+3,hook,1.5,1.5,locked
+3,problem,3.0,3.0,locked
+3,scope,2.5,2.5,locked
+3,architecture,3.0,2.5,faster pointer
+3,decisions,3.0,2.5,two slides only
+3,demo,7.0,6.5,locked
+3,evidence,3.5,3.5,locked
+3,not-done,1.5,1.5,locked
+3,lessons,1.5,1.0,optional if late
+3,questions,3.5,4.0,≥3:00 held
 
