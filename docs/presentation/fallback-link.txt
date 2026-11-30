@@ -1,0 +1,13 @@
+# Demo fallback recording
+
+Commit a real screen+voice recording as:
+  docs/presentation/demo-fallback.mp4
+
+Requirements:
+- Follow demo-script.md steps 1–7
+- Trim to ≤ 7 minutes
+- Must play with network disabled (test this)
+- Timestamps already mapped in demo-script.md failure column
+
+Until the file exists, this note marks the required location.
+Record early in Week 15; re-record if a step fails.
