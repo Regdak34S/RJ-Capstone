@@ -23,4 +23,3 @@ Ship a mobile-first responsive layout so the tool is usable on a phone browser.
 
 **Communication (actual sentence):**  
 “I’m not taking a full mobile redesign into this release candidate — it is about two full workdays and would push Must-have assemble/checklist. I’ll keep the layout usable in a phone browser as-is and park a responsive pass on the backlog if capacity appears after RC.”
-g CR-001-mobile-redesign.md…]()
