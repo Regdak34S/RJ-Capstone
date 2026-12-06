@@ -1,6 +1,6 @@
 # Onboarding — Content Creation Project
 
-**Time budget:** ~10 minutes to orientation, then one first issue.
+**Time budget:** ~10 minutes for orientation, then one first issue.
 
 ## Vocabulary
 
@@ -47,7 +47,7 @@
 **Acceptance criteria**
 
 1. Given a section, toggling a checklist item persists `done` across reload.  
-2. Unknown item id → `UNKNOWN_ITEM` (or documented equivalent).  
+2. Unknown item ID → `UNKNOWN_ITEM` (or documented equivalent).  
 3. Unit or acceptance test names the criterion; `bash script/test` stays green.
 
 **Hints:** Extend the project document shape carefully; follow `addSection` error-code style; do not use `innerHTML` for item labels.
