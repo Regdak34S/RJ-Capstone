@@ -77,6 +77,6 @@ Real outputs (abridged) are pasted in README §7 and were produced by these runs
 
 ## Signature
 
-I did not invent a green third-party run. Author CLI path is verified. Third-party rows will be completed when the tester session happens.
+I did not invent a green third-party run. The author CLI path is verified. Third-party rows will be completed when the tester session happens.
 
 **Signed:** Reggie Johnson · 2026-11-21
