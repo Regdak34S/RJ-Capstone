@@ -1,8 +1,16 @@
-# AI Usage Log 
+# AI Usage Log
 
 **Owner:** Reggie Johnson  
 **Policy set:** August 25, 2026  
-**Last entry:** November 28, 2026
+**Last entry:** December 6, 2026  
+
+## Integrity statement
+
+This repository is my own work. I wrote or directly supervised, reviewed, and understand every line in it, and I can explain any part of it on request. All assistance I received — from AI tools, documentation, tutorials, libraries, classmates, or anyone else — is disclosed in this file. Third-party code and content are attributed and used within their licenses. No requirement, test result, measurement, or log entry in this repository is fabricated.
+
+— Reggie Johnson, 2026-12-06
+
+---
 
 ## Policy
 
@@ -70,3 +78,4 @@ This project has **no runtime AI model** in the product. The most volatile exter
 
 | November 24–28, 2026 | Grok | Week 14 handoff/deployment/THIRD-PARTY structure and checklist tables. | Section outlines. | All landmines, cost arithmetic, license defense, and deploy steps verified against this static+localStorage architecture. No Dockerfile invented for a static app. | setup/test/smoke green; docs cross-read. |
 
+| December 1–6, 2026 | Grok | Final package: retrospective structure, baseline note, submission checklist. | Outline of retro sections. | All numbers taken from hours-log, test-results, defect-log; integrity statement is mine; no fabricated clean-machine third-party result. | Suite 29 passed on freeze tree. |
