@@ -62,7 +62,7 @@ In scope for this verification cycle:
 | E4 | Open severity S2 defects | ≤ 2 | defect log |
 | E5 | Every fixed defect names a regression test | 100% of Fixed rows | defect log |
 
-**Honest note:** Must FRs not yet implemented (ASM-05, CHECK-12, full NAV-06, TRACE-20 productization) remain **gaps**, not silent passes. Exit E2 is scored against implemented Must set unless noted.
+**Honest note:** Must FRs not yet implemented (ASM-05, CHECK-12, full NAV-06, TRACE-20 productization) remain **gaps**, not silent passes. Exit E2 is scored against implemented Must Set unless noted.
 
 ## 7. Risks to the testing itself
 
