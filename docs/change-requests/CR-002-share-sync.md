@@ -21,4 +21,4 @@ Allow two users to collaborate on the same project document (sync beyond one bro
 
 **Destination:** `docs/backlog.md` item **B-01**, estimate ~25 h, needs new ADRs before acceptance criteria freeze.
 
-**Reason:** Conflicts with baselined single-user localStorage scope. Not a small feature add.
+**Reason:** Conflicts with baselined single-user localStorage scope. Not a small feature addition.
