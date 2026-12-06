@@ -2,7 +2,7 @@
 
 ## §0 — Overview (one page)
 
-**Audience:** engineer who has never opened this repository.  
+**Audience:** an engineer who has never opened this repository.  
 **ADRs:** [docs/adr/README.md](adr/README.md)
 
 ### Component diagram (textual)
@@ -45,9 +45,9 @@ Labeled flows: **UI → domain** (add section, edit body, set status); **domain 
 # Architecture — Content Creation Project
 
 **Version:** 0.1  
-**Date:** 2026-10-03  
+**Date:** 2026-12-06  
 **Author:** Reginald Johnson  
-**Status:** Draft  
+**Status:** Finished 
 
 ## 1. Purpose
 
