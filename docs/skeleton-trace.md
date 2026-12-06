@@ -22,7 +22,7 @@ One row per hop. "Real" means the production component, not a stub, a mock, a ha
 
 **Notes on hop 2:** This architecture has no application server or REST route layer (ADR 0001–0003). The “route” hop is the browser loading the module entry. That is intentional and labeled here so it is not mistaken for a stub.
 
-**Notes on hop 4:** In the browser the real store is `localStorage`. In Node CI the same `ProjectStore` contract runs against `MemoryAdapter` so smoke and unit tests exercise the Persistence component without a browser. Both paths use the same seed document.
+**Notes on hop 4:** In the browser, the real store is `localStorage`. In Node CI, the same `ProjectStore` contract runs against `MemoryAdapter` so smoke and unit tests exercise the Persistence component without a browser. Both paths use the same seed document.
 
 **Missing bone (next tasks):** Full ProjectMap UI (FR-MAP-01), DraftEditor (FR-DRAFT-02), StatusBoard (FR-PROG-03), Checklist (FR-CHECK-12), Assembly (FR-ASM-05) — see issues below.
 
