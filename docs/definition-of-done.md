@@ -8,10 +8,10 @@ An item is **Done** only when **all** of the following are true:
 2. Every acceptance criterion for that requirement has been checked by running it (not only by reading the code).
 3. Automated checks that cover the change are green locally and in CI (`bash script/test`, workflow `ci`).
 4. No secret, key, token, or real user data was added to the repository.
-5. Error paths produce a message that names what failed (e.g. `UNKNOWN_SECTION`, `INVALID_STATUS`).
+5. Error paths produce a message that names what failed (e.g., `UNKNOWN_SECTION`, `INVALID_STATUS`).
 6. New user-facing surfaces are keyboard-operable.
 7. Any behavior a stranger needs is reflected in README or the demo script.
-8. Any AI use on this item is recorded in `docs/ai-usage.md` the same session.
+8. Any AI use on this item is recorded in `docs/ai-usage.md` in the same session.
 9. Time spent is written to `docs/hours-log.csv` the same day.
 10. The item was demonstrated end-to-end from a clean/seeded state.
 
