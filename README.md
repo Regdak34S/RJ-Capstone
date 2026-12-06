@@ -7,6 +7,14 @@
 
 ---
 
+## Status at final tag
+
+**Release:** v1.0.1 · **Suite:** 29/29 pass · **License:** Apache-2.0 (SPDX: `Apache-2.0`)
+
+**Open Must gaps (disclosed):** FR-CHECK-12 (checklist), FR-ASM-05 (assemble Markdown), FR-NAV-06 full force-navigation. See `CHANGELOG.md` Known issues and `docs/defect-log.md`.
+
+**Clean machine:** Follow Install → Test → Run below. Success signal: `SMOKE OK (store): Introduction — draft` and page shows **Introduction — draft**.
+
 ## 1. What it is and who it is for
 
 A **single-user, browser-based** tool for organizing a content map, drafting section text, tracking section status (`not_started` → `draft` → `in_review` → `final`), and saving the project document in the browser so it survives reload.
@@ -191,3 +199,4 @@ See [LICENSE](LICENSE).
 - **Onboarding:** [docs/onboarding.md](docs/onboarding.md)
 - **ADRs:** [docs/adr/README.md](docs/adr/README.md)
 - **Changelog / known issues:** [CHANGELOG.md](CHANGELOG.md)
+
