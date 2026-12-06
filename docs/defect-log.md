@@ -1,10 +1,8 @@
-[defect-log.md](https://github.com/user-attachments/files/34529750/defect-log.md)
-[defect-log.md](https://github.com/user-attachments/files/34529422/defect-log.md)
 # Defect Log — Milestone 11
 
 **Project:** Content Creation Project  
 **Author:** Reggie Johnson  
-**Last updated:** 2026-11-07  
+**Last updated:** 2026-12-06  
 
 Severity: S1 blocker · S2 major · S3 minor · S4 cosmetic  
 Priority: P1 fix now · P2 this iteration · P3 backlog · P4 optional  
@@ -35,7 +33,7 @@ Each report includes the seven fields: ID, Title, Steps, Expected, Actual, Sever
 | Field | Content |
 |-------|---------|
 | **ID** | DEF-002 |
-| **Title** | Unknown section id returned vague error on draft update |
+| **Title** | Unknown section ID returns a vague error on draft update |
 | **Steps** | `updateSectionBody(project, "nope", "x")` |
 | **Expected** | Stable code `UNKNOWN_SECTION` |
 | **Actual** | Generic throw without code field in early draft |
@@ -105,7 +103,7 @@ Each report includes the seven fields: ID, Title, Steps, Expected, Actual, Sever
 | **ID** | DEF-006 |
 | **Title** | FR-NAV-06 force-navigation not fully implemented |
 | **Steps** | Edit draft; click another section without save |
-| **Expected** | Documented force flag or confirm to discard |
+| **Expected** | Documented force flag or confirmation to discard |
 | **Actual** | Banner `UNSAVED_CHANGES` only; no force path |
 | **Severity** | S2 |
 | **Priority** | P2 |
@@ -121,7 +119,7 @@ Each report includes the seven fields: ID, Title, Steps, Expected, Actual, Sever
 |-------|---------|
 | **ID** | DEF-007 |
 | **Title** | FR-CHECK-12 checklist not implemented |
-| **Steps** | Attempt to toggle checklist item on a section |
+| **Steps** | Attempt to toggle a checklist item in a section |
 | **Expected** | Persist done flag per AC |
 | **Actual** | No checklist UI or service API |
 | **Severity** | S2 |
@@ -138,7 +136,7 @@ Each report includes the seven fields: ID, Title, Steps, Expected, Actual, Sever
 |-------|---------|
 | **ID** | DEF-008 |
 | **Title** | FR-ASM-05 assemble Markdown not implemented |
-| **Steps** | Request assemble when all sections final |
+| **Steps** | Request assemble when all sections are final |
 | **Expected** | Markdown output or `INCOMPLETE_SECTIONS` |
 | **Actual** | No assemble function |
 | **Severity** | S2 |
@@ -172,7 +170,7 @@ Each report includes the seven fields: ID, Title, Steps, Expected, Actual, Sever
 |-------|---------|
 | **ID** | DEF-010 |
 | **Title** | styles.css filename mismatch broke CI build historically |
-| **Steps** | Run `bash script/build` with file named `styles` |
+| **Steps** | Run `bash script/build` with a file named `styles` |
 | **Expected** | Build OK |
 | **Actual** | Missing `styles.css` |
 | **Severity** | S1 (at the time) |
@@ -191,3 +189,4 @@ Each report includes the seven fields: ID, Title, Steps, Expected, Actual, Sever
 | Open | 4 (DEF-005, 006, 007, 008) |
 | S1 open | 0 |
 | S2 open | 3 (NAV partial, CHECK, ASM) |
+
