@@ -1,8 +1,8 @@
 ### Elicitation Notes
 
-**Date:** 2026-09-10
-**Interviewee:** Austin
-**Length:** 1 Hour and 30 Minutes
+**Date:** 2026-09-10  
+**Interviewee:** Austin  
+**Length:** 1 Hour and 30 Minutes  
 
 ## Facts
 
