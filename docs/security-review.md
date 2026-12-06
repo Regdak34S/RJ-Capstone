@@ -40,5 +40,3 @@ Static single-user app: no auth server, no network API at runtime. Primary risks
 | SEC-03 | localStorage visible to any script on origin | S3 | **Accepted** — expected for this architecture; no secrets stored |
 
 No Critical findings open for this RC.
-[security-review.md](https://github.com/user-attachments/files/34814165/security-review.md)
-
