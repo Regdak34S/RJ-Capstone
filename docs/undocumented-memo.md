@@ -24,7 +24,7 @@ I did **not** choose “ran out of time” as the strategy for caret debt; I cho
 
 ## 3. Bus factor
 
-**After Week 13 docs: bus factor is still 1** for product intent. A competent stranger can **run** the suite and smoke from the README (author-verified). They cannot yet **extend** checklist/assemble without reading requirements + defect log + backlog and making design calls I never recorded.
+**After Week 13 docs: bus factor is still 1** for product intent. A competent stranger can **run** the suite and smoke from the README (author-verified). They cannot yet **extend** the checklist/assemble without reading requirements + defect log + backlog and making design calls I never recorded.
 
 For bus factor **2**, these would need to exist and be true:
 
@@ -36,11 +36,10 @@ For bus factor **2**, these would need to exist and be true:
 
 **Candidate:** duplicate “success looks like Introduction” prose repeated in README, smoke comments, and skeleton-trace without pointing to a single canonical acceptance line.
 
-**Defense for deletion:** every copy will drift (one still says skeleton-only).  
+**Defense for deletion:** Every copy will drift (one still says skeleton-only).  
 
 **Why I keep a short form in README anyway:** graders and testers start there; the canonical automated signal remains `SMOKE OK (store): Introduction — draft`. I reduced duplication in the Week 13 README rewrite rather than deleting smoke’s message.
 
 ---
 
 Specific, priced, honest, actionable — that was the bar for this memo.
-
