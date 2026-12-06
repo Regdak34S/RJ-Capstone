@@ -1,7 +1,6 @@
 # Scoping Decision - Capstone Content Creation Project
 
 
-
 **Author:** Reginald Johnson ·  **Date:** 2026-09-06 ·  **Course week:** 2
 
 ---
@@ -13,7 +12,7 @@ A student trying to finish a capstone often sits down with scattered notes, half
 ## 2. Evidence a user exists
 
 
-Interview date: September-1-2026
+Interview date: September 1, 2026
 Interview length: 1 Hour 
 Interviewee/role: Mike (Video Content Organizer) 
 Full write-up: `docs/interviews/2026-09-01-rj.md`
@@ -75,7 +74,7 @@ I am deliberately keeping the progress tracking view simple, just a few states p
 
 **Rejected: Automated capstone topic generator.** It failed the “user need” gate: my interview notes focused on structuring and finishing a chosen topic, not inventing one, and there was no quote asking for help picking a topic. Condition for revisiting: only if later interviews or my own experience show that topic selection is blocking progress more than content completion.
 
-**Rejected: Deep integration with existing note-taking tools.** It failed the “scope and hours” gate; even a minimal integration with multiple tools would blow past the 75-hour ceiling and distract from the core content flow. Condition for revisiting: closed, not deferred, this belongs in a future project, not this capstone.
+**Rejected: Deep integration with existing note-taking tools.** It failed the “scope and hours” gate; even a minimal integration with multiple tools would blow past the 75-hour ceiling and distract from the core content flow. Condition for revisiting: closed, not deferred; this belongs in a future project, not this capstone.
 
 ## 8. 240-hour Scope Sizer budget, reconciled
 
