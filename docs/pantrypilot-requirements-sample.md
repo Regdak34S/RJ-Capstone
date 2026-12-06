@@ -1,7 +1,7 @@
 # Software Requirements Specification — PantryPilot (worked excerpt)
 
 **Author:** M. Ruiz  **Version:** 1.0  **Date:** 2026-02-09
-**Status:** Draft
+**Status:** Finished
 
 > This is an excerpt from the book's running example, not a complete document —
 > six requirements out of twenty-eight. Use it to see the *shape* of a good
