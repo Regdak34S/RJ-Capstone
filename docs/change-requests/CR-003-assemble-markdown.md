@@ -7,7 +7,7 @@
 
 ## Request
 
-Implement assemble of final Markdown when sections are `final`.
+Implement assembly of the final Markdown when sections are `final`.
 
 ## Three-line impact analysis
 
