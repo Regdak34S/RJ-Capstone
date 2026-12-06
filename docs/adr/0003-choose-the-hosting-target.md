@@ -1,7 +1,7 @@
 # ADR 0003 — Hosting target
 
 - **Status:** Accepted
-- **Date:** 2026-10-03
+- **Date:** 2026-12-06
 - **Decider:** Reginald Johnson (Student Architect)
 - **Requirements affected:** CON-02, NFR-MNT-01, NFR-PORT-01
 - **Related ADRs:** 0001, 0002
@@ -18,7 +18,7 @@ The application is a static set of HTML, CSS, and JavaScript files with no serve
 | Cloudflare Pages (free) | 4.40 | Free tier; no card for basic static; similar static model |
 | Local-only (no public host) | 4.15 | $0 and simplest, but fails the public demo/share path |
 
-Scores taken from `docs/tech-evaluation.csv` (decision = hosting). Top two are within 0.25; GitHub Pages chosen because the repository already lives on GitHub and the maintainer path is already documented around clone + open.
+Scores taken from `docs/tech-evaluation.csv` (decision = hosting). The top two are within 0.25; GitHub Pages chosen because the repository already lives on GitHub and the maintainer path is already documented around clone + open.
 
 ## Decision
 
