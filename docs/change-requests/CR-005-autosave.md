@@ -19,7 +19,7 @@ Treat missing auto-save as a bug; save on each input event.
 
 **REJECT**
 
-**Reason:** Not a defect against FR-SAVE-09. Explicit save is the specified contract; auto-save was considered in Iteration 1 self-review and rejected. Demo script and README document Save.
+**Reason:** Not a defect against FR-SAVE-09. Explicit save is the specified contract; auto-save was considered in Iteration 1 self-review and rejected. Demo script and README document: Save.
 
 **Communication:**  
 “That behavior is intentional — drafts save when you hit Save so we can warn on unsaved navigation. Auto-save would be a new change request, not a bug fix, and I’m not taking it in this RC.”
