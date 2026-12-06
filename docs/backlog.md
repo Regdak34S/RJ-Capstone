@@ -1,6 +1,6 @@
 # Backlog — deferred work (nothing deleted from requirements)
 
-Items moved here keep estimates and acceptance criteria. Referenced from CHANGELOG change table and CRs.
+Items moved here keep estimates and acceptance criteria. Referenced in the CHANGELOG change table and CRs.
 
 ## B-01 — Shared multi-user sync (from CR-002)
 
@@ -29,5 +29,4 @@ Items moved here keep estimates and acceptance criteria. Referenced from CHANGEL
 ## B-05 — In-place draft edit (caret) DEF-005
 
 - **Estimate:** ~3 h  
-- **AC:** Typing mid-string does not jump caret to end.  
-[backlog.md](https://github.com/user-attachments/files/34814303/backlog.md)
+- **AC:** Typing mid-string does not jump the caret to the end.  
