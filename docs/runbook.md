@@ -22,7 +22,7 @@
 
 ## Health check
 
-**Command:** `bash script/smoke`
+**Command:** `bash script/smoke.`
 
 | State | Output signal |
 |-------|----------------|
@@ -53,7 +53,7 @@
 
 | ID | Symptom (operator words) | Trace | What to do |
 |----|--------------------------|-------|------------|
-| DEF-001 | “Empty section name got saved” | `EMPTY_SECTION_NAME` | Fixed; regression `AC-MAP-01-2`. If regresses, check `createSection` trim. |
+| DEF-001 | “Empty section name got saved” | `EMPTY_SECTION_NAME` | Fixed; regression `AC-MAP-01-2`. If it regresses, check `createSection` trim. |
 | DEF-002 | “Unknown section blew up weirdly” | `UNKNOWN_SECTION` | Fixed; domain throws stable code. |
 | DEF-003 | “Bad status stuck on section” | `INVALID_STATUS` | Fixed; `VALID_STATUSES` guard. |
 | DEF-006 | “I switched sections and lost work warning only” | FR-NAV-06 partial | **Workaround:** Save before switch. Full force path deferred (B-03). |
@@ -71,8 +71,8 @@
 ## Escalation
 
 1. Reproduce with `bash script/smoke` and `bash script/test`.  
-2. Check `docs/defect-log.md` and `CHANGELOG.md` Known issues.  
-3. If data loss in browser only: reseed via reload on empty store (Introduction returns); prior drafts are gone unless the user copied them.
+2. Check `docs/defect-log.md` and `CHANGELOG.md` for known issues.  
+3. If data loss is in the browser only: reseed via reload on empty store (Introduction returns); prior drafts are gone unless the user copied them.
 
 **Owner:** Reggie Johnson (course project).
 
@@ -84,10 +84,10 @@
 
 ### Numbered steps (GitHub Pages / static)
 
-1. Identify last known-good tag (e.g. `v0.9.0-rc.1` or previous `v1.0.0` commit).  
+1. Identify the last known-good tag (e.g., `v0.9.0-rc.1` or the previous `v1.0.0` commit).  
 2. `git checkout v0.9.0-rc.1` (or `git revert` on the Pages source branch).  
 3. Push the branch GitHub Pages builds from.  
-4. Wait for Pages deploy; hard-refresh the site.  
+4. Wait for Pages to deploy; hard-refresh the site.  
 5. Run local verification: `bash script/smoke` on that tag tree → expect `SMOKE OK (store): Introduction — draft`.  
 6. If smoke fails, stop and fix forward; do not force-push `main` without a written reason.
 
@@ -95,5 +95,4 @@
 
 1. `git checkout v1.0.0` (or prior tag).  
 2. `bash script/setup && bash script/test && bash script/smoke`.  
-3. `bash script/start` and confirm UI seed row.
-
+3. `bash script/start` and confirm the UI seed row.
