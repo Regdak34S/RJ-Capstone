@@ -1,15 +1,9 @@
 # Project Charter - Reginald Johnson
 
-**Owner:** Reggie · **Course:** Capstone · **Started:** 2026-08-25 · **Last revised:** 2026-09-12
+**Owner:** Reggie · **Course:** Capstone · **Started:** 2026-08-25 · **Last revised:** 2026-12-06
 
 ## 1. Purpose
 
-<!-- Two or three sentences. Why does this capstone exist for you, and what
-     will be true at the end that is not true now? Verifiable, not aspirational.
-     BAD:  "To build an impressive project that shows my skills."
-     GOOD: "To ship one small system that a stranger can clone, run from the
-            README, and extend — and to produce the requirements, design, test,
-            and handoff documents a professional team would expect alongside it." -->
 The purpose of this capstone is to give me experience managing and completing a software project from the beginning through the end of the semester. By the end of the sixteen weeks, I want to have a completed project with the required documentation, testing, and repository organization so that someone else can understand what I built and how I worked on it.
 
 ## 2. Project
@@ -34,8 +28,6 @@ The purpose of this capstone is to give me experience managing and completing a 
 
 ## 4. Definition of finished
 
-<!-- Write the acceptance test for the whole semester, as something someone
-     else could check without asking you a question. Three to six bullets. -->
     - The Content Creation Project's core workflow is completed and works according to the requirements decided in Week 2.
     - The required documentation has been completed and is organized in the repository.
     - The project has been tested, and the results are documented.
@@ -43,11 +35,6 @@ The purpose of this capstone is to give me experience managing and completing a 
     - The repository contains the required project files and has a clean, organized structure.
 
 ## 5. Non-goals - what I will NOT build or do
-
-<!-- At least five. Non-goals are the only part of this charter that can stop a
-     bad decision in Week 10, so make them specific enough to point at.
-     BAD:  "I won't over-engineer it."
-     GOOD: "I will not build a mobile client. Web only, one browser target." -->
 
 1. I will not build multiplayer functionality.
 2. I will not add a social or login system.
@@ -77,4 +64,5 @@ The purpose of this capstone is to give me experience managing and completing a 
 I have counted the cost of this work as honestly as I can today, and I accept the
 schedule above.
 
-Reginald Johnson, 2026-09-12
+Reginald Johnson, 2026-12-06
+
