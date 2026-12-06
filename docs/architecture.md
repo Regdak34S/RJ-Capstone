@@ -1,11 +1,11 @@
 # Architecture — Content Creation Project
 
-## §0 — Overview (one page)
+## §0 — Overview
 
 **Audience:** an engineer who has never opened this repository.  
 **ADRs:** [docs/adr/README.md](adr/README.md)
 
-### Component diagram (textual)
+### Component diagram
 
 ```text
 ┌─────────────┐     render / events      ┌──────────────────┐
@@ -59,7 +59,7 @@ This document specifies the runtime architecture for the single-user web Content
 
 **Actors**
 - Student (primary user) — creates and edits one project at a time in the browser.
-- Maintainer — clones the repo and runs from README (NFR-MNT-01).
+- Maintainer — clones the repo and runs from the README (NFR-MNT-01).
 
 **External systems**
 - Browser localStorage (persistence boundary).
@@ -157,7 +157,7 @@ Each contract is the minimum the component guarantees.
 ### I-LOAD — reopen draft (FR-LOAD-10)
 - **In:** `{ projectId }` or default key
 - **Out:** project document or empty skeleton
-- **Error:** `CORRUPT_DOCUMENT` (reset with user confirm)
+- **Error:** `CORRUPT_DOCUMENT` (reset with user confirmation)
 
 ### I-VIEW — project overview (FR-VIEW-11)
 - **In:** none (current project)
@@ -174,7 +174,7 @@ Each contract is the minimum the component guarantees.
 
 ## 6. Data model
 
-Logical document stored under key `ccp:project:v1` (or per-project keys).
+Logical document stored under the key `ccp:project:v1` (or per-project keys).
 
 | Entity | Key | Fields (type, nullability) | Invariants |
 |--------|-----|----------------------------|------------|
@@ -215,21 +215,21 @@ No silent data loss.
 
 - Every failure surfaces a **named code** and a **user-visible message** that states what failed.
 - Persistence never writes partial documents; replace whole JSON atomically.
-- Corrupt load → offer reset to empty project after confirm (NFR-REL-02).
+- Corrupt load → offer reset to empty project after confirmation (NFR-REL-02).
 - No secrets in messages or storage keys (NFR-SEC-01).
 
 ### Concrete edge cases (≥ 12)
 
-1. Empty section list on map create → `EMPTY_MAP`  
-2. Unknown section id → `UNKNOWN_SECTION`  
+1. Empty section list on map creation → `EMPTY_MAP`  
+2. Unknown section ID → `UNKNOWN_SECTION`  
 3. Invalid status string → `INVALID_STATUS`  
 4. Assemble with non-final section → `INCOMPLETE_SECTIONS`  
 5. Navigate away with dirty draft → `UNSAVED_CHANGES`  
 6. localStorage quota exceeded → `QUOTA_EXCEEDED`  
 7. JSON parse failure on load → `CORRUPT_DOCUMENT`  
 8. Missing schemaVersion → migrate or reject  
-9. Duplicate section id on import → reject  
-10. Checklist item id not found → `UNKNOWN_ITEM`  
+9. Duplicate section ID on import → reject  
+10. Checklist item ID not found → `UNKNOWN_ITEM`  
 11. Browser private mode / blocked storage → detect and show “storage unavailable”  
 12. Multi-tab overwrite (last write wins) → document limitation; optional timestamp warning  
 13. Oversized single draft (&gt; 1 MB) → warn before save  
