@@ -2,11 +2,11 @@
 
 **Author:** Reginald Johnson  
 **Version:** 1.1  
-**Date:** 2026-09-18  
-**Status:** Draft
+**Date:** 2026-12-06  
+**Status:** Finished
 
 ## 1. Purpose and Scope
-This system is a small web-based Content Creation Project that helps a student organize, draft, track, revise, and assemble a capstone deliverable from scattered ideas and section drafts. It serves a single primary user who needs a clear, repeatable path from rough notes to a finished document, and it must let that user create a content map, work through guided section checklists, see progress by status, capture revision notes, and assemble completed sections into one final deliverable. Explicitly outside this release are mobile clients, login or multi-user accounts, real-time collaboration, full video/audio editing, and social-media publishing.
+This small web-based content creation project helps a student organize, draft, track, revise, and assemble a capstone deliverable from scattered ideas and section drafts. It serves a single primary user who needs a clear, repeatable path from rough notes to a finished document, and it must let that user create a content map, work through guided section checklists, see progress by status, capture revision notes, and assemble completed sections into one final deliverable. Explicitly outside this release are mobile clients, login or multi-user accounts, real-time collaboration, full video/audio editing, and social-media publishing.
 
 ---
 
@@ -131,7 +131,7 @@ If any assumption proves false or a dependency becomes unavailable, the correspo
 
 ### FR-ASM-05
 **Priority:** Must
-**Requirement:** The user shall be able to assemble all the final deliverable project sections for completion. Before presenting, all sections must be marked complete.
+**Requirement:** The user shall be able to assemble all the final deliverable project sections for completion. Before presenting, the user must mark all sections complete.
 **Rationale:** This requirement ensures the user can combine all completed sections into a final deliverable, similar to exporting a finished video.
 **Acceptance criteria:**
 - Given all sections are marked complete, when the user assembles the final deliverable, then the system generates the final project file.
