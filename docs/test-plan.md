@@ -1,10 +1,9 @@
-[test-plan.md](https://github.com/user-attachments/files/34529633/test-plan.md)
 # Test Plan — Content Creation Project
 
 **Project:** RJ-Capstone Content Creation  
 **Author:** Reggie Johnson  
 **Plan version:** 1.0  
-**Date:** 2026-11-07  
+**Date:** 2026-12-06  
 **Scope commit (named):** `iteration-1` / main at Milestone 11 freeze  
 
 ---
@@ -44,12 +43,12 @@ In scope for this verification cycle:
 - Runtime: Node 20+ (`.nvmrc`)
 - OS: Linux CI (`ubuntu-latest`) and local macOS/Windows with Node
 - Command: `bash script/test` (also `npm test` if wired)
-- Data: `bash script/seed-test-data` regenerates happy/boundary/hostile under `tests/data/`
+- Data: `bash script/seed-test-data` regenerates happy/boundary/hostile under `tests/data/.`
 - No network services required (localStorage/MemoryAdapter only)
 
 ## 5. Entry criteria
 
-- Iteration 1 tag or equivalent main build installs with `bash script/setup`
+- Iteration 1 tag or equivalent main build installs with `bash script/setup.`
 - `bash script/lint` and `bash script/build` green
 - `docs/requirements.md` and issues list available for criterion IDs
 
@@ -85,5 +84,4 @@ In scope for this verification cycle:
 
 I own the assertions in this suite. Assistant proposals were reviewed before acceptance.
 
-**Signed:** Reggie Johnson · 2026-11-07
-
+**Signed:** Reggie Johnson · 2026-12-06
