@@ -17,6 +17,25 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: Semantic Ve
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-06
+
+### Added
+- `docs/retrospective.md` — final semester retrospective with numbers and reallocation rule.
+- `docs/baseline.md` — Week 8 scope baseline for change-control trail.
+- Integrity statement at top of `docs/ai-usage.md`.
+
+### Changed
+- Final documentation freeze for submission tag **v1.0.1** (docs and audit fixes only after feature freeze).
+
+### Known issues
+- **DEF-005 (S3)** — caret jump on full re-render. Workaround: pause typing.
+- **DEF-006 (S2)** — FR-NAV-06 force-nav incomplete. Workaround: Save before switch.
+- **DEF-007 (S2)** — FR-CHECK-12 checklist not implemented.
+- **DEF-008 (S2)** — FR-ASM-05 assemble Markdown not implemented.
+- Open Musts **FR-CHECK-12**, **FR-ASM-05**, **FR-NAV-06** (full) disclosed here, in README, and in the defect log.
+
+
+
 ## [1.0.0] - 2026-11-23
 
 ### Added
