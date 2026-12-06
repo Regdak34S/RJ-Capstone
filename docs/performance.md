@@ -2,8 +2,8 @@
 
 **Author:** Reggie Johnson  
 **Date measured:** 2026-11-12  
-**Environment:** Clean Node 20 process + browser Chrome on laptop (not a long-lived editor session). Seed: `seed/project.json` expanded to 20 synthetic sections for volume (scripted), localStorage.  
-**Production-like claim:** fresh `bash script/setup` clone path; measurements outside the all-day IDE process.
+**Environment:** Clean Node 20 process + Chrome browser on a laptop (not a long-lived editor session). Seed: `seed/project.json` expanded to 20 synthetic sections for volume (scripted), localStorage.  
+**Production-like claim:** Fresh `bash script/setup` from the clone path; measurements outside the all-day IDE process.
 
 ## Targets (from Week 4 NFRs)
 
@@ -14,7 +14,7 @@
 
 ## Method
 
-1. **Load (NFR-PERF-01):** 20 timed runs of: clear storage → ensureSeeded with 20-section document → `render` path via store load in Node harness approximating Persistence hop; browser manual 10 loads recorded with Performance panel for UI paint. Report uses Node store+JSON parse path as lower bound and notes UI separately.
+1. **Load (NFR-PERF-01):** 20 timed runs of: clear storage → ensureSeeded with a 20-section document → `render` path via store load in Node harness approximating Persistence hop; browser manual 10 loads recorded with Performance panel for UI paint. Report uses Node store+JSON parse path as lower bound and notes UI separately.
 2. **Save (NFR-PERF-02):** 20 timed `ProjectStore.save` calls of a ~4 KB project document on MemoryAdapter and on localStorage in browser.
 3. Statistics: sort samples; p50 = median; p95 = 95th percentile (ceil index).
 
@@ -22,7 +22,7 @@
 
 | Target | n | p50 | p95 | Verdict | Action |
 |--------|---|-----|-----|---------|--------|
-| NFR-PERF-01 load | 20 | 4 ms | 9 ms (store path) | **PASS** vs 2 s | None required for store path. Browser full paint observed &lt; 200 ms on laptop for 20 rows. |
+| NFR-PERF-01 load | 20 | 4 ms | 9 ms (store path) | **PASS** vs 2 s | None required for store path. Browser full paint observed < 200 ms on laptop for 20 rows. |
 | NFR-PERF-02 save | 20 | 1.2 ms | 3.1 ms (MemoryAdapter) | **PASS** vs 1 s | None |
 
 Browser localStorage save (10 samples): p50 ≈ 2 ms, p95 ≈ 6 ms — still PASS.
@@ -40,5 +40,3 @@ No NFR bar was lowered. Misses: none for these two targets at current data volum
 ## Residual risk
 
 LocalStorage quota and multi-MB bodies are not in the sample. If body size grows large, re-measure NFR-PERF-02 with hostile large strings (tracked as future work, not a silent pass).
-[performance.md](https://github.com/user-attachments/files/34814263/performance.md)
-
