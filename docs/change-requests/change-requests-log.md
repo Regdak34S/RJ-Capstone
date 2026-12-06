@@ -165,4 +165,3 @@ Saved as `docs/change-requests/CR-017-native-mobile-app.md`:
 ```
 
 A rejection with a number in it is a decision. A rejection without one is an excuse.
-ing change-request-log.md…]()
