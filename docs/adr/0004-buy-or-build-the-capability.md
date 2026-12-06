@@ -1,7 +1,7 @@
 # ADR 0004 — Build versus buy for core capability
 
 - **Status:** Accepted
-- **Date:** 2026-10-03
+- **Date:** 2026-12-06
 - **Decider:** Reginald Johnson (Student Architect)
 - **Requirements affected:** FR-MAP-01, FR-DRAFT-02, FR-PROG-03, FR-ASM-05, FR-SAVE-09, FR-LOAD-10, CON-02, NFR-MNT-01
 - **Related ADRs:** 0001, 0002, 0003
@@ -47,4 +47,3 @@ If a Must requirement is added that cannot be met with native form controls and 
 | Core FRs require no third-party runtime | docs/architecture.md §10, docs/requirements.md | 2026-10-03 |
 | $0 and single-user scope | docs/charter.md, docs/scoping-decision.md | 2026-10-03 |
 | Out-of-scope items exclude collaboration / AI drafting | docs/scoping-decision.md §5 | 2026-10-03 |
-
