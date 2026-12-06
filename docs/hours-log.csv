@@ -1,4 +1,10 @@
 date,interview/task,hours,ai_assisted,planned_hours,notes
+2026-09-01,Week 1 charter problem framing users,2.5,no,3.0,[reconstructed from commits/docs]
+2026-09-08,Week 2 elicitation notes scope,3.0,partial,3.0,[reconstructed from commits/docs]
+2026-09-15,Week 3 requirements FR draft MoSCoW,4.0,partial,4.0,[reconstructed from commits/docs]
+2026-09-22,Week 4 NFR + acceptance criteria polish,3.5,no,3.5,[reconstructed from commits/docs]
+2026-09-29,Week 5 tech evaluation ADRs draft,4.0,yes,4.0,[reconstructed from commits/docs]
+2026-10-03,Week 6 architecture diagrams data model flows,5.0,partial,5.0,[reconstructed from commits/docs]
 2026-10-08,Week 7 WBS draft task list and risk brainstorm,2.0,yes,2.5,AI proposed structure; O/M/P mine
 2026-10-08,Week 7 three-point estimates capacity schedule burn-down,2.5,no,3.0,
 2026-10-09,Week 7 risk register scoring and plan.md assembly,2.0,partial,2.0,
@@ -30,5 +36,7 @@ date,interview/task,hours,ai_assisted,planned_hours,notes
 2026-11-26,Week 14 handoff landmines bus-factor issues groom,3.0,partial,3.0,
 2026-11-27,Week 14 CHANGELOG 1.0.0 THIRD-PARTY succession memo,2.5,yes,2.5,structure assisted; judgments mine
 2026-11-28,Week 14 release checklist README SPDX tag prep,1.5,no,1.5,
-
-
+2026-11-29,Week 15 run-sheet one-liner demo-script,3.0,partial,3.0,
+2026-11-30,Week 15 deck slides evidence not-done qa-prep,4.0,yes,4.0,
+2026-12-01,Week 15 rehearsals fallback plan,2.5,no,2.5,
+2026-12-06,Week 16 final package verify suite tag prep,2.0,no,2.0,
