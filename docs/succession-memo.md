@@ -51,4 +51,3 @@ Everything about **running** the system is written down.
 ## 6. Licensing vs coursework
 
 LICENSE is **Apache-2.0** (SPDX: `Apache-2.0`). I chose it for clear patent grant and commercial-friendly reuse of a small static tool. Coursework IP: confirm your institution’s policy on student-owned vs. school-owned course projects; this repo assumes **student-authored** code under Apache-2.0 as filed in the course repository. If your program requires a different notice, replace LICENSE only after written confirmation from the program—do not leave dual conflicting headers.
-
