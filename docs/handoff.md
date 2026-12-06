@@ -1,7 +1,7 @@
 # Handoff Guide — Content Creation Project
 
 **Audience:** the engineer who inherits this project and **cannot ask you a question.**  
-**Version:** v1.0.0 · **Date:** 2026-11-28 · **Author:** Reggie Johnson
+**Version:** v1.0.0 · **Date:** 2026-12-06 · **Author:** Reggie Johnson
 
 ---
 
@@ -33,7 +33,7 @@
 
 ### good-first-issue (referenced)
 
-**Title:** FR-CHECK-12 — toggle checklist item and persist `done`  
+**Title:** FR-CHECK-12 — toggle checklist item and persist `done.`  
 **Acceptance:** toggle persists across reload; unknown id → named error; tests green.  
 **Likely files:** `src/app/project-service.js`, `src/app/render.js`, `tests/acceptance/`, `src/persistence/project-store.js`  
 **Labels:** `good-first-issue`, `FR-CHECK-12`
