@@ -1,7 +1,6 @@
-[iteration-1-self-review.md](https://github.com/user-attachments/files/34227139/iteration-1-self-review.md)
 # Iteration 1 — four-pass self-review
 
-**Date:** 2026-10-30  
+**Date:** 2026-12-06  
 **Slices reviewed:** FR-MAP-01, FR-DRAFT-02, FR-PROG-03 (also FR-VIEW-11 / FR-SAVE-09)
 
 Passes: (1) Correctness vs acceptance criteria · (2) Error paths · (3) Readability / ownership · (4) Security & secrets
@@ -48,4 +47,6 @@ Passes: (1) Correctness vs acceptance criteria · (2) Error paths · (3) Readabi
 ## Outside reviewer
 
 None this iteration (Normal tier). Medium tier optional later.
+
+
 
