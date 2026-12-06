@@ -1,7 +1,7 @@
 # Plan - Content Creation Project (Week 7 baseline)
 
 **Author:** Reginald Johnson  
-**Date:** 2026-10-09  
+**Date:** 2026-12-06  
 **Status:** Baseline for Weeks 8-16  
 **Commit purpose:** plan: baseline WBS, schedule, risk register, and scope decision
 
@@ -17,7 +17,7 @@ This plan is the document every later milestone reports progress against. Estima
 | Planning sessions logged (Week 6) | 4 (8.5 h total) |
 | **Calibration factor applied to remaining work** | **1.15** |
 
-**Rationale:** No construction tasks have completed yet, so the factor cannot be computed from estimate-vs-actual construction rows. Charter risk R3 (difficulty estimating) and prior coursework experience of underestimating by roughly 10–20% support a conservative **1.15**. After the first five construction tasks finish, the factor will be recomputed from the log and this plan updated.
+**Rationale:** No construction tasks have been completed yet, so the factor cannot be computed from estimate-vs-actual construction rows. Charter risk R3 (difficulty estimating) and prior coursework experience of underestimating by roughly 10–20% support a conservative **1.15**. After the first five construction tasks finish, the factor will be recomputed from the log and this plan updated.
 
 **How applied:** Every task Expected effort \(E = (O + 4M + P) / 6\) is multiplied by 1.15 to produce **Calibrated hours**. The project buffer is calculated on calibrated totals and is **not** hidden inside individual task estimates.
 
@@ -192,7 +192,7 @@ Nominal personal capacity ≈ 8.5 h/week (charter). Course overhead (readings, r
 
 | Item | Req IDs | MoSCoW before | MoSCoW after | Hours recovered (cal) | Why (one sentence) |
 |------|---------|---------------|--------------|----------------------:|--------------------|
-| Section-specific prompts library | (Should feature, no FR id in Must set) | Should | Won't | ~8 (scoping) | Not required for core organize→draft→status→assemble path; cut order #3 already committed in Week 2 |
+| Section-specific prompts library | (Should feature, no FR ID in Must set) | Should | Won't | ~8 (scoping) | Not required for core organize→draft→status→assemble path; cut order #3 already committed in Week 2 |
 | Reflection journal view | - | Should | Won't | ~6 | Same: does not block primary user goal |
 | Export presets (portfolio/archive) | - | Should | Won't | ~6 | Assembly Markdown download (FR-ASM-05) covers Must need |
 | FR-REV-04 revision log UI | FR-REV-04 | Should | Won't | ~6.0 | Status + checklist already show progress; full revision history is valuable but not Must for ship |
@@ -203,14 +203,14 @@ Nominal personal capacity ≈ 8.5 h/week (charter). Course overhead (readings, r
 | FR-TEST-22 full test suite | FR-TEST-22 | Should | Could (partial kept) | ~4.0 recovered vs full suite | T-8.4 keeps minimal smoke only |
 | FR-DOC-19 extensive maintainer docs beyond README | FR-DOC-19 | Could | Won't (beyond README) | ~2.0 | README + architecture + ADRs satisfy NFR-MNT-01 / FR-TRACE-20 |
 
-**Hours recovered (approximate from removed Should/Could and thin slices):** ≈ 47 h calibrated equivalent vs unconstrained wish list.
+**Hours recovered (approximate from removed Should/Could and thin slices):** ≈ 47 h calibrated equivalent vs. unconstrained wish list.
 
 ### Post-cut plan total
 
 | Item | Hours |
 |------|------:|
 | Must-path tasks kept (WP-1..8 + T-R.1..3, excluding cut-driven removals already not in WBS) | 82.2 |
-| Less: tasks that implemented cut Should work (none were in baseline WBS as Must) | 0 |
+| Less: tasks that implemented cut should work (none were in baseline WBS as Must) | 0 |
 | **Calibrated Must construction** | **82.2** |
 | Still over capacity (57.0) | **−25.2** |
 
@@ -239,7 +239,7 @@ This gap is real. Closing it requires **cutting Must-path surface area** or **in
 1. **Keep all Must FRs** listed in architecture traceability.
 2. **Reduce task estimates only after evidence** (spikes Week 9); do not silently shrink O/M/P today.
 3. **Schedule Must path first**; if Week 10 gate fails, cut in this order: T-8.4 depth → T-R.2 → non-blocking polish in T-7.2 → optional dependency field in T-2.2.
-4. **Named crossing week:** under ideal burn of capacity only, the plan exceeds remaining capacity **immediately (Week 8)** if all 82.2 h are treated as fixed. Therefore the burn-down baseline below uses a **phased Must subset** of **52.0 h calibrated** (core vertical slice through Assembly + minimal NFR pass) + **8.0 h buffer** = **60.0 h**, with remaining NFR polish and docs treated as best-effort inside leftover capacity.
+4. **Named crossing week:** under ideal burn of capacity only, the plan exceeds remaining capacity **immediately (Week 8)** if all 82.2 h are treated as fixed. Therefore, the burn-down baseline below uses a **phased Must subset** of **52.0 h calibrated** (core vertical slice through Assembly + minimal NFR pass) + **8.0 h buffer** = **60.0 h**, with remaining NFR polish and docs treated as best-effort inside leftover capacity.
 
 ### Phased Must subset used for burn-down baseline
 
@@ -254,7 +254,7 @@ This gap is real. Closing it requires **cutting Must-path surface area** or **in
 
 **Scope decision sentence:** I am committing to the vertical slice (map → draft → save → status → checklist → assemble) plus keyboard/reliability gates and README/Pages ship path; full accessibility polish, broad automated tests, and revision-history UI are deferred or Won't so the plan fits ~57 h net capacity with a visible buffer.
 
-`docs/requirements.md` is updated: cut/deferred items marked **Won't** and flagged for Week-8 change control.
+`docs/requirements.md` is updated: cut/deferred items marked **Won't** and flagged for Week 8 change control.
 
 ---
 
