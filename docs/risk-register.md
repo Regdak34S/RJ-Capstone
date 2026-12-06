@@ -1,7 +1,7 @@
 # Risk Register - Content Creation Project
 
 **Author:** Reginald Johnson  
-**Date:** 2026-10-09  
+**Date:** 2026-12-06  
 **Baseline paired with:** `docs/plan.md`  
 **Owner of all risks (role):** Student Architect / sole engineer
 
@@ -45,7 +45,7 @@ Every response that spends hours appears as a funded task in `docs/plan.md` (T-R
 
 ## R-02 — localStorage multi-tab overwrite or quota
 
-**Statement:** Because the Persistence design uses a single localStorage key with last-write-wins, concurrent tabs or a large draft may throw QuotaExceededError or silently lose data → user loses work → NFR-REL-02 / NFR-PRIV-01 confidence drops and emergency export work displaces feature tasks.
+**Statement:** Because the Persistence design uses a single localStorage key with last-write-wins, concurrent tabs or a large draft may throw QuotaExceededError or silently lose data → the user loses work → NFR-REL-02 / NFR-PRIV-01 confidence drops and emergency export work displaces feature tasks.
 
 - **Category:** technical  
 - **Likelihood:** 3  
