@@ -1,14 +1,14 @@
 # ADR 0002 — Data store
 
 - **Status:** Accepted
-- **Date:** 2026-10-03
+- **Date:** 2026-12-06
 - **Decider:** Reginald Johnson (Student Architect)
 - **Requirements affected:** FR-SAVE-09, FR-LOAD< NFR-REL-02, NNo NFR-PERF-02, CON-02
 - **Related ADRs:** 0001, 0003
 
 ## Context
 
-The application stores a single active project document (sections, drafts, statuses, checklist items, revision notes). Volume is student-scale: ≤ 30 sections, &lt; 500 KB JSON. There is no multi-user concurrent write requirement and no server identity. Data must survive browser close/reopen (NFR-REL-02) and be fully deletable by the user (NFR-PRIV-01). Cost must remain $0.
+The application stores a single active project document (sections, drafts, statuses, check items, revision notes). Volume is student-scale: ≤ 30 sections, &lt; 500 KB JSON. There is no multi-user concurrent write requirement and no server identity. Data must survive browser close/reopen (NFR-REL-02) and be fully deletable by the user (NFR-PRIV-01). Cost must remain $0.
 
 ## Options considered
 
@@ -22,7 +22,7 @@ Scores taken from `docs/tech-evaluation.csv` (decision = data-store). Top two ar
 
 ## Decision
 
-We will store the project document in the browser's localStorage under a versioned key (e.g. `ccp:project:v1`). The Persistence component owns the serialize/deserialize boundary.
+We will store the project document in the browser's localStorage under a versioned key (e.g., `ccp:project:v1`). The Persistence component owns the serialize/deserialize boundary.
 
 ## Consequences
 
