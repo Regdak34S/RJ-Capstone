@@ -1,9 +1,8 @@
-[test-results.md](https://github.com/user-attachments/files/34529730/test-results.md)
 # Test Results — Milestone 11
 
-**Date:** 2026-11-07  
+**Date:** 2026-12-06  
 **Commit SHA:** `uncommitted-milestone-11` (replace with `git rev-parse HEAD` after commit)  
-**Command:** `bash script/test`  
+**Command:** `bash script/test.`  
 **Environment:** Node v24.15.0, local verification host  
 
 ## Suite summary
@@ -35,7 +34,7 @@ Levels included: `tests/unit/`, `tests/integration/`, `tests/acceptance/`.
 - FR-ASM-05 — assemble not implemented (DEF-008)
 - FR-CHECK-12 — checklist not implemented (DEF-007)
 - FR-TRACE-20 — assembled-doc traceability not built
-- FR-REV-04, FR-HIST-08 — Should, out of scope this cycle
+- FR-REV-04, FR-HIST-08 — Should be out of scope this cycle
 - NFR-PERF-02 — timed save measurement not automated
 
 ## Exit criteria check
@@ -50,3 +49,20 @@ Levels included: `tests/unit/`, `tests/integration/`, `tests/acceptance/`.
 
 **Exit decision:** Ship verification package with known gaps. Do not rewrite E4 to pass; the open Must gaps are intentional backlog items for Weeks 12+.
 
+
+---
+
+## Final freeze verification (Week 16)
+
+**Date:** 2026-12-06  
+**Command:** `bash script/test` on submission tree  
+**Result:** 29 pass / 0 fail  
+**Smoke:** `SMOKE OK (store): Introduction — draft` (when run without FORCE_STORAGE_DOWN)
+
+### Clean-machine status
+
+See also `docs/clean-machine-test.md`.
+
+- Author path on clean tree: documented Week 13–14.  
+- **Third-party tester:** complete the tester rows in `docs/clean-machine-test.md` before Canvas if not already done; do not invent names or times.  
+- Open Must gaps at tag: **FR-CHECK-12**, **FR-ASM-05**, **FR-NAV-06** (full force) — disclosed, not claimed passing.
