@@ -15,4 +15,3 @@
 | 7 | At least one REJECT and one DEFER CR on record | **PASS** — CR-001 REJECT, CR-002/004 DEFER |
 
 **Overall:** **PASS for tagging 0.9.0-rc.1** with known S2 gaps deferred (checklist, assemble, full NAV).
-[rc-exit-criteria.md](https://github.com/user-attachments/files/34814228/rc-exit-criteria.md)
