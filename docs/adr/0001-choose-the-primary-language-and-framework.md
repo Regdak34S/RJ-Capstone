@@ -1,14 +1,14 @@
 # ADR 0001 — Primary language and framework
 
 - **Status:** Accepted
-- **Date:** 2026-10-03
+- **Date:** 2026-12-06
 - **Decider:** Reginald Johnson (Student Architect)
 - **Requirements affected:** FR-MAP-01, FR-DRAFT-02, FR-SAVE-09, FR-LOAD-10, FR-VIEW-11, NFR-PERF-01, NFR-PERF-02, NFR-MNT-01, CON-02, CON-03
 - **Related ADRs:** 0002, 0003, 0004
 
 ## Context
 
-The product is a single-user, offline-capable content-creation tool that runs entirely in the browser. The primary user organizes sections, drafts text, tracks status, and assembles a final deliverable. There is no multi-user collaboration, no authentication, and no server-side application logic in scope. The charter limits learning to at most two technologies (Linux and JavaScript already listed). The budget is $0, and the machine is an 8 GB RAM Windows laptop. A maintainer must be able to open the project from the README in ≤ 10 minutes with no build toolchain required if possible.
+The product is a single-user, offline-capable content-creation tool that runs entirely in the browser. The primary user organizes sections, drafts text, tracks status, and assembles a final deliverable. There is no multi-user collaboration, no authentication, and no server-side application logic in scope. The charter limits learning to at most two technologies (Linux and JavaScript already listed). The budget is $0, and the machine is an 8 GB RAM Windows laptop. A maintainer must be able to open the project from the README in ≤ 10 minutes with no build toolchain required, if possible.
 
 ## Options considered
 
@@ -50,4 +50,3 @@ If a future Must requirement introduces multi-user real-time collaboration or a 
 | Vanilla JS + localStorage covers core FRs | docs/tech-evaluation.csv language-framework rows | 2026-10-03 |
 | Charter learning budget max 2 technologies | docs/charter.md §3 | 2026-10-03 |
 | $0 budget constraint | docs/charter.md §3, CON-02 | 2026-10-03 |
-
