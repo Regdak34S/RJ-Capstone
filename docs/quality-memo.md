@@ -1,4 +1,3 @@
-[quality-memo.md](https://github.com/user-attachments/files/34529430/quality-memo.md)
 # Quality Judgment Memo — Milestone 11
 
 **To:** Engineer inheriting Content Creation Project  
@@ -9,11 +8,11 @@
 
 **E1 (100% suite pass)** protects against shipping a red build. A failing unit test on `INVALID_STATUS` is cheaper than a confused demo.
 
-**E2 (verified-Must coverage)** is about requirements, not lines. I set a high bar (≥85%) for *implemented* Must behavior. Counting unimplemented ASM/CHECK as “verified” would be fraud. Against *all* Must rows the number is 77.8%; against the Iteration 1 implemented set, acceptance tests are green. I am not inflating E2 by deleting gap rows.
+**E2 (verified-Must coverage)** is about requirements, not lines. I set a high bar (≥85%) for *implemented* Must behavior. Counting unimplemented ASM/CHECK as “verified” would be fraud. Against *all* Must rows, the number is 77.8%; against the Iteration 1 implemented set, acceptance tests are green. I am not inflating E2 by deleting gap rows.
 
 **E3 (zero open S1)** means no ship-stoppers. We met it.
 
-**E4 (≤2 open S2)** is the uncomfortable one. I have **three** open S2s: partial NAV-06, missing CHECK-12, missing ASM-05. I **missed E4 on purpose rather than relabel severity**. Those are real Must gaps. Softening E4 on Saturday so the memo looks clean would train the wrong habit.
+**E4 (≤2 open S2)** is the uncomfortable one. I have **three** open S2s: partial NAV-06, missing CHECK-12, missing ASM-05. I **missed E4 on purpose rather than relabeling severity**. Those are real Must gaps. Softening E4 on Saturday so the memo looks clean would train the bad habit.
 
 **E5 (regression names on fixes)** is non-negotiable for Fixed rows; without a red-then-green story the fix is folklore.
 
@@ -32,13 +31,13 @@ I am not pretending these are “features coming soon” without owners. They si
 
 **Browser driver acceptance.** Cost: a CSS-only regression or click-handler bug could escape. Successor should add one Playwright (or equivalent) path for add-section → save → reload.
 
-**Multi-tab localStorage.** Cost: last-write-wins corruption if two tabs edit. Failure mode: silent overwrite. Successor test: two MemoryAdapter instances is insufficient; needs real browser.
+**Multi-tab localStorage.** Cost: last-write-wins corruption if two tabs edit. Failure mode: silent overwrite. Successor test: two MemoryAdapter instances are insufficient; needs real browser.
 
 These are the two bets I am least comfortable with.
 
 ## 4. Assistant review burden
 
-From this week’s generation pass: of **ten** proposed cases, **three** asserted the wrong thing (two expected UI strings that do not exist; one treated whitespace name as valid). Error rate ~30%. At that rate I am **not** allowed to bulk-accept generated tests. Fastest safe pace: read every assertion, run it once red if it claims a defect, then keep. Recorded in `docs/ai-usage.md`.
+From this week’s generation pass: of **ten** proposed cases, **three** asserted the wrong thing (two expected UI strings that do not exist; one treated whitespace name as valid). Error rate ~30%. At that rate, I am **not** allowed to bulk-accept generated tests. Fastest safe pace: read every assertion, run it once red if it claims a defect, then keep. Recorded in `docs/ai-usage.md`.
 
 ## Closing
 
